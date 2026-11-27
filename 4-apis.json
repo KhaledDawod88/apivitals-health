@@ -1,0 +1,8 @@
+[
+  {"name": "GitHub API", "url": "https://api.github.com/zen"},
+  {"name": "JSONPlaceholder", "url": "https://jsonplaceholder.typicode.com/todos/1"},
+  {"name": "Open-Meteo", "url": "https://api.open-meteo.com/v1/forecast?latitude=31.2&longitude=29.9&current_weather=true"},
+  {"name": "PokeAPI", "url": "https://pokeapi.co/api/v2/pokemon/1"},
+  {"name": "Cat Facts", "url": "https://catfact.ninja/fact"},
+  {"name": "httpbin", "url": "https://httpbin.org/status/200"}
+]
