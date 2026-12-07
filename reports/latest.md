@@ -1,13 +1,13 @@
 # API Health Report
-*2026-12-06 15:35 UTC, by Khaled Dawod*
+*2026-12-07 19:08 UTC, by Khaled Dawod*
 
-**6/6 APIs responding** | average response 92 ms | slow threshold 800 ms
+**5/6 APIs responding** | average response 86 ms | slow threshold 800 ms
 
 | API | Status | HTTP | Response time |
 |---|---|---|---|
-| GitHub API | 🟢 UP | 200 | 66 ms |
-| JSONPlaceholder | 🟢 UP | 200 | 65 ms |
-| Open-Meteo | 🟢 UP | 200 | 145 ms |
-| PokeAPI | 🟢 UP | 200 | 71 ms |
-| Cat Facts | 🟢 UP | 200 | 100 ms |
-| httpbin | 🟢 UP | 200 | 106 ms |
+| GitHub API | 🔴 DOWN | 403 | 178 ms |
+| JSONPlaceholder | 🟢 UP | 200 | 48 ms |
+| Open-Meteo | 🟢 UP | 200 | 39 ms |
+| PokeAPI | 🟢 UP | 200 | 38 ms |
+| Cat Facts | 🟢 UP | 200 | 131 ms |
+| httpbin | 🟢 UP | 200 | 174 ms |
